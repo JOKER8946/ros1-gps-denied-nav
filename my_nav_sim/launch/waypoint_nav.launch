@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="my_nav_sim" type="waypoint_nav.py" name="waypoint_nav" output="screen">
+    <rosparam command="load" file="$(find my_nav_sim)/config/waypoints.yaml"/>
+  </node>
+</launch>
